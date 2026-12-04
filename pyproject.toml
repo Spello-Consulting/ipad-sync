@@ -36,6 +36,9 @@ mypy_path = "src"
 explicit_package_bases = true
 strict = true
 
+[tool.pyutil]
+managed_scripts = ["launch.sh"]
+
 [[tool.mypy.overrides]]
 module = ["sc_foundation.*", "pymobiledevice3.*", "dotenv.*"]
 follow_imports = "skip"
